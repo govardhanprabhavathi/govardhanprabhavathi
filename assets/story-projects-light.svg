@@ -1,32 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-label="Featured Projects">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="286" viewBox="0 0 880 286" role="img" aria-label="Featured Projects: cybershield, statesyncweb, GmailAssistant, cadenceorg, Pixcross">
   <style>
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <text x="0" y="26" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" letter-spacing=".14em" fill="#1a7f37">FEATURED WORK</text>
-  <text x="0" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="26" font-weight="700" letter-spacing="-.02em" fill="#1f2328">Things I've built</text>
-  <text x="0" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">Selected public repositories in computer vision, security, and web.</text>
+  <text x="0" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="26" font-weight="700" letter-spacing="-.02em" fill="#1f2328">Recent projects</text>
+  <text x="0" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">Recent systems across AI security, cross-device state sync, inbox automation, and web design.</text>
   <line x1="0" y1="102" x2="880" y2="102" stroke="#e4e8ec"/>
 
-  <!-- Project 1 -->
-  <text x="0" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="15" font-weight="600" fill="#1f2328">aircanvas</text>
-  <text x="130" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">Virtual canvas with real-time hand gesture tracking</text>
-  <text x="880" y="132" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">TypeScript · OpenCV</text>
+  <!-- 1. cybershield -->
+  <text x="0" y="132" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">01</text>
+  <text x="28" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="15" font-weight="600" fill="#1f2328">cybershield</text>
+  <text x="176" y="132" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">12-agent AI security &amp; sub-2ms threat containment</text>
+  <text x="880" y="132" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">Python · FastAPI · Next.js</text>
   <line x1="0" y1="146" x2="880" y2="146" stroke="#f0f2f4"/>
 
-  <!-- Project 2 -->
-  <text x="0" y="166" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="15" font-weight="600" fill="#1f2328">cybershield</text>
-  <text x="130" y="166" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">Automated security auditing &amp; vulnerability scanner</text>
-  <text x="880" y="166" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">Python · Security</text>
+  <!-- 2. statesyncweb -->
+  <text x="0" y="166" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">02</text>
+  <text x="28" y="166" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="15" font-weight="600" fill="#1f2328">statesyncweb</text>
+  <text x="176" y="166" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">Offline-first cross-device workspace state sync</text>
+  <text x="880" y="166" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">TypeScript · Next.js · Socket.IO</text>
   <line x1="0" y1="180" x2="880" y2="180" stroke="#f0f2f4"/>
 
-  <!-- Project 3 -->
-  <text x="0" y="200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="15" font-weight="600" fill="#1f2328">friday</text>
-  <text x="130" y="200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">Desktop voice assistant for workflow automation</text>
-  <text x="880" y="200" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">Python · AI</text>
+  <!-- 3. GmailAssistant -->
+  <text x="0" y="200" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">03</text>
+  <text x="28" y="200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="15" font-weight="600" fill="#1f2328">GmailAssistant</text>
+  <text x="176" y="200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">FisherBowl AI inbox triage &amp; daily automation</text>
+  <text x="880" y="200" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">TypeScript · Gemini · Next.js</text>
   <line x1="0" y1="214" x2="880" y2="214" stroke="#f0f2f4"/>
 
-  <!-- Project 4 -->
-  <text x="0" y="234" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="15" font-weight="600" fill="#1f2328">pixcrossstudio</text>
-  <text x="130" y="234" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">Scroll-driven interactive portfolio website</text>
-  <text x="880" y="234" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">Frontend · Animation</text>
+  <!-- 4. cadenceorg -->
+  <text x="0" y="234" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">04</text>
+  <text x="28" y="234" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="15" font-weight="600" fill="#1f2328">cadenceorg</text>
+  <text x="176" y="234" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">Engineering cadence &amp; workflow workspace</text>
+  <text x="880" y="234" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">Active · In Progress</text>
+  <line x1="0" y1="248" x2="880" y2="248" stroke="#f0f2f4"/>
+
+  <!-- 5. Pixcross -->
+  <text x="0" y="268" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">05</text>
+  <text x="28" y="268" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="15" font-weight="600" fill="#1f2328">Pixcross</text>
+  <text x="176" y="268" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif" font-size="14" fill="#59636e">Creative web design agency &amp; UI/UX showcase</text>
+  <text x="880" y="268" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="12" fill="#1a7f37">HTML · CSS · JavaScript</text>
 </svg>
